@@ -1,0 +1,21 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  font-family: Arial, sans-serif;
+  background: #fff;
+  color: #111;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-align: center;
+  font-size: clamp(3rem, 10vw, 6rem);
+  font-weight: bold;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
