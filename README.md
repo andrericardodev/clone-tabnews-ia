@@ -11,6 +11,10 @@ npm run dev
 
 Acesse http://localhost:3000. Para produção, execute `npm run build` e `npm start`.
 
+## Testes
+
+`npm test` faz o build, sobe o servidor de produção em uma porta livre, roda os testes de `tests/` com o Vitest e desliga o servidor no fim. O Vitest requer Node.js 22.12 ou superior (nas versões 22, 24 ou a partir da 26).
+
 ## Lint e formatação
 
 O projeto usa ESLint e Prettier:
