@@ -11,7 +11,10 @@ async function buscarTotalDeConteudos() {
 
     if (!resposta.ok) return null;
 
-    const total = Number(resposta.headers.get("x-pagination-total-rows"));
+    const cabecalho = resposta.headers.get("x-pagination-total-rows");
+    if (cabecalho === null || cabecalho.trim() === "") return null;
+
+    const total = Number(cabecalho);
     return Number.isFinite(total) ? total : null;
   } catch {
     return null;
