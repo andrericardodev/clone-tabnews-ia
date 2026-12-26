@@ -11,6 +11,11 @@ Clone do TabNews criado com IA no curso.dev/ia.
 
 - Textos da interface e mensagens de commit em português (pt-BR).
 
+## Testes
+
+- Toda rota precisa de um teste E2E em `tests/`, que acessa o servidor e o banco de verdade, sem mocks.
+- O banco precisa estar no ar antes de `npm test`: `docker compose up -d --wait`.
+
 ## Lint e formatação
 
 - ESLint (`eslint-config-next/core-web-vitals`) e Prettier com a configuração padrão.
