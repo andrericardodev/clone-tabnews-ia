@@ -65,7 +65,3 @@ test("GET /api/v1/status conta as conexões abertas no banco", async () => {
     antes.banco_de_dados.conexoes_abertas + 3,
   );
 });
-
-test("GET /api/v1/status responde sem erros", async () => {
-  await fetch(url);
-});
