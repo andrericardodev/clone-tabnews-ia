@@ -10,3 +10,15 @@ npm run dev
 ```
 
 Acesse http://localhost:3000. Para produção, execute `npm run build` e `npm start`.
+
+## Lint e formatação
+
+O projeto usa ESLint e Prettier:
+
+- `npm run lint`: verifica o código com o ESLint (`npm run lint:fix` corrige o que for possível).
+- `npm run format`: formata os arquivos com o Prettier (`npm run format:check` só verifica).
+
+Ao rodar `npm install`, um hook de pre-commit é instalado com husky e lint-staged. A cada commit, ele roda o ESLint e o Prettier só nos arquivos staged:
+
+- problemas de formatação são corrigidos automaticamente e entram no commit;
+- erros **e avisos** do ESLint bloqueiam o commit. O hook é mais rígido que o `npm run lint`, que aceita avisos.
