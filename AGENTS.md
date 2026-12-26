@@ -15,6 +15,12 @@ Clone do TabNews criado com IA no curso.dev/ia.
 
 - Textos da interface e mensagens de commit em português (pt-BR).
 
+## Fluxo de trabalho
+
+- Siga o GitHub Flow: toda mudança vai em uma branch própria e entra na `main` por pull request, nunca por commit direto.
+- Antes de criar a branch, atualize a `main` (`git switch main && git pull`) e parta dela.
+- Depois do merge, volte para a `main`, atualize-a e apague a branch local e a remota.
+
 ## Testes
 
 - Toda rota precisa de um teste E2E em `tests/`, que acessa o servidor e o banco de verdade, sem mocks.
