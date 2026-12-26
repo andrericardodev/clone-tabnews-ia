@@ -1,4 +1,5 @@
 # clone-tabnews-ia
+
 Clone do TabNews criado com IA no curso.dev/ia
 
 Site em Next.js 16.2.12 com App Router. Requer Node.js 20.9 ou superior.
