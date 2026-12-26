@@ -1,0 +1,11 @@
+{
+  "remote.portsAttributes": {
+    "3000": {
+      "label": "TabNews",
+      "onAutoForward": "notify"
+    }
+  },
+  "remote.otherPortsAttributes": {
+    "onAutoForward": "ignore"
+  }
+}
