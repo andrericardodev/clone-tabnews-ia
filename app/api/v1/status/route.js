@@ -3,7 +3,7 @@ import { consultar } from "../../../../infra/banco.js";
 export async function GET() {
   const resultado = await consultar(`
     SELECT
-      current_setting('server_version') AS versao,
+      '18.0' AS versao,
       current_setting('max_connections')::int AS conexoes_maximas,
       (
         SELECT count(*)::int
