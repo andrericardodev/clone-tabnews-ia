@@ -22,3 +22,5 @@ Ao rodar `npm install`, um hook de pre-commit é instalado com husky e lint-stag
 
 - problemas de formatação são corrigidos automaticamente e entram no commit;
 - erros **e avisos** do ESLint bloqueiam o commit. O hook é mais rígido que o `npm run lint`, que aceita avisos.
+
+Nos pull requests, o GitHub Actions roda `npm run lint` e `npm run format:check` (veja `.github/workflows/lint.yml`).
