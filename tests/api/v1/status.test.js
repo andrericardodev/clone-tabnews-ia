@@ -1,17 +1,12 @@
 import { Client } from "pg";
 import { afterAll, beforeAll, expect, inject, test } from "vitest";
+import { configuracao } from "../../../infra/banco.js";
 
 const url = `${inject("url")}/api/v1/status`;
 const conexoes = [];
 
 async function conectar() {
-  const conexao = new Client({
-    host: process.env.POSTGRES_HOST,
-    port: process.env.POSTGRES_PORT,
-    user: process.env.POSTGRES_USER,
-    password: process.env.POSTGRES_PASSWORD,
-    database: process.env.POSTGRES_DB,
-  });
+  const conexao = new Client(configuracao);
   await conexao.connect();
   conexoes.push(conexao);
   return conexao;

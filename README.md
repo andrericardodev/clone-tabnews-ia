@@ -20,6 +20,8 @@ O banco local é um PostgreSQL 19.0 que roda no Docker (veja `compose.yml`), com
 
 O usuário, a senha e o nome do banco só são aplicados na primeira vez que ele sobe. Para trocá-los depois, apague os dados e suba de novo.
 
+Quando a variável `DATABASE_URL` existe (como no Preview da Vercel), ela é usada no lugar das credenciais separadas. A conexão usa SSL e verifica o certificado, a menos que a URL defina outro `sslmode`.
+
 ## API
 
 - `GET /api/v1/status`: retorna a data e a hora atuais (UTC) e a versão, o máximo de conexões e as conexões abertas do banco.
