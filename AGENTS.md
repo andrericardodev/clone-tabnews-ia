@@ -7,6 +7,10 @@ Clone do TabNews criado com IA no curso.dev/ia.
 - Next.js com App Router (diretório `app/`)
 - JavaScript, sem TypeScript
 
+## Produção
+
+- Hospedado na Vercel, no domínio https://clone-tabnews-ia-one-eta.vercel.app.
+
 ## Convenções
 
 - Textos da interface e mensagens de commit em português (pt-BR).
