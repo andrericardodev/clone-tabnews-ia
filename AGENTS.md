@@ -28,7 +28,7 @@ Clone do TabNews criado com IA no curso.dev/ia.
 
 ## Lint e formatação
 
-- ESLint (`eslint-config-next/core-web-vitals`) e Prettier com a configuração padrão.
+- ESLint (`js/recommended`, `eslint-config-next/core-web-vitals` e `@vitest/eslint-plugin`) e Prettier com a configuração padrão.
 - Depois de alterar código, rode `npm run format` e `npm run lint`.
 - Antes de cada commit, `npm run format:check` e `npm run lint` devem passar sem erros.
 - Não desative regras com `eslint-disable`; corrija o código.
