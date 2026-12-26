@@ -13,7 +13,7 @@
     "test": "vitest run"
   },
   "engines": {
-    "node": ">=20.9.0"
+    "node": "26.x"
   },
   "dependencies": {
     "next": "16.2.12",

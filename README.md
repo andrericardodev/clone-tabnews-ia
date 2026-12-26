@@ -2,7 +2,7 @@
 
 Clone do TabNews criado com IA no curso.dev/ia
 
-Site em Next.js 16.2.12 com App Router. Requer Node.js 20.9 ou superior.
+Site em Next.js 16.2.12 com App Router. Requer Node.js 26, a versão fixada no `package.json` (usada também pelo CI) e no `.nvmrc`. Com o nvm, execute `nvm install` para instalar e ativar essa versão.
 
 ```sh
 npm install
@@ -30,7 +30,7 @@ Quando a variável `DATABASE_URL` existe (como no Preview e na Produção da Ver
 
 Os testes acessam o banco de verdade, então suba-o antes com `docker compose up -d --wait`.
 
-`npm test` faz o build, sobe o servidor de produção em uma porta livre, roda os testes de `tests/` com o Vitest e desliga o servidor no fim. O Vitest requer Node.js 22.12 ou superior (nas versões 22, 24 ou a partir da 26).
+`npm test` faz o build, sobe o servidor de produção em uma porta livre, roda os testes de `tests/` com o Vitest e desliga o servidor no fim.
 
 Nos pull requests, o GitHub Actions também roda `npm test` (veja `.github/workflows/testes.yml`).
 
