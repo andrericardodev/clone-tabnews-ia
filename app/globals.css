@@ -9,13 +9,29 @@ body {
   color: #111;
 }
 
-ul {
-  margin: 0;
-  padding: 0;
-  list-style: none;
+main {
+  max-width: 40rem;
+  padding: 2rem 1rem;
   text-align: center;
-  font-size: clamp(3rem, 10vw, 6rem);
-  font-weight: bold;
+}
+
+h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(2rem, 6vw, 3.5rem);
+}
+
+.frase {
+  margin: 0 0 1.5rem;
+  font-size: 1.25rem;
   line-height: 1.5;
-  text-transform: uppercase;
+}
+
+.total {
+  margin: 0 0 1.5rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+a {
+  color: #0969da;
 }
